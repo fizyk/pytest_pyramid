@@ -81,6 +81,7 @@ select = [
     "I",   # isort
     "PT",  # flake8-pytest-style
     "PYI", # flake8-pyi
+    "SIM", # flake8-simplify
     "TRY", # tryceratops
     "UP",  # pyupgrade
 ]
